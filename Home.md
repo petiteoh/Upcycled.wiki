@@ -4,8 +4,8 @@ Live link on Heroku
 
 Upcycle Design Documents:
 
-MVP
-Schema
-Sample State
-Backend Routes
-Frontend Routes
+MVP <br>
+Schema <br>
+Sample State <br>
+Backend Routes <br>
+Frontend Routes <br>
