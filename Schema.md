@@ -37,7 +37,7 @@
 | `created_at`        | datetime          | not null                 |
 | `updated_at`        | datetime          | not null                 |
 
-## 'materials`
+## `materials`
 | column name         | data type         | details                  |
 |-	              |-	          |-	                     |
 | `id`                | integer           | not null, primary key    |
@@ -45,7 +45,7 @@
 | `created_at`        | datetime          | not null                 |
 | `updated_at`        | datetime          | not null                 |
 
-## 'locations`
+## `locations`
 | column name         | data type         | details                  |
 |-	              |-	          |-	                     |
 | `id`                | integer           | not null, primary key    |
