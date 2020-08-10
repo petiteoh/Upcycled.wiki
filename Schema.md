@@ -16,7 +16,7 @@
 | column name         | data type         | details                  |
 |-	              |-	          |-	                     |
 | `id`                | integer           | not null, primary key    |
-| `creator`           | string            |                          |
+| `creator_id`        | integer           |                          |
 | `image`             | string            |                          |
 | `title`             | string            | not null                 |
 | `description`       | text              | not null                 |
