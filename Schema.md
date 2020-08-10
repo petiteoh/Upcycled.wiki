@@ -12,10 +12,6 @@
 | `created_at`        | datetime          | not null                 |
 | `updated_at`        | datetime          | not null                 |
 
-> index on `email, unique: true` <br>
-> index on `session_token, unique: true` <br>
-<br>
-
 ## `posts`
 | column name         | data type         | details                  |
 |-	              |-	          |-	                     |
