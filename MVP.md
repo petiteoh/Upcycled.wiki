@@ -1,49 +1,50 @@
-Hosting Site (1st day)
-- upcycle on Heroku
+### MVP List
 
-User Authentication (1st day cade)
+Hosting Site
+- Nommly will be hosted on Heroku
+<br>
+
+User Authentication
 - Visitor can access a "logged-in" environment by clicking the demo button
-- Visitor can sign-up/log-in/log-out
+- Visitor can sign-up, log-in and log-out
+<br>
 
-Splash (1st day victor)
-- this would be front-end heavy?
-- nav bar will consist of:
-- Profile
-- about page
-- FAQ
-- Carbon Calculator
--center splash info:
-- How much carbon footprint reduced from upcycling community
-- sign up sign in form
+Splash
+- About section
+- FAQ section
+- Interactive Infographic
+- Live Leaderboard
+<br>
 
-c02 saved calculator (1st day nikki)
-- predetermined weight for certain items
-- use the weight of the items to calculate based on predetermined weight of material
-- need to flesh this our a little more because I have a poor science bg LOL
-- people can key inputs using this calculator to just see how much carbon footprint is reduced by whatever they plan to upcycle
+Posts
+- Upcycle project title
+- Image with description on creation
+- Categories input: dropdown list + other
+- Material input: dropdown list + other
+- Location input: dropdown list + other
+<br>
 
-Posts (1st day artem)
-- upcycling project title
-- image with step-by-step on creation
-- categories: dropdown list + other
-- material: dropdown list + other
-- made in: (location tags)
-
-Profile (2nd day cade)
-- Zero Hero(ZH) can view all own posts, 
+Profile
+- Zero Hero(ZH) can view all own posts
 - recycled posts
 - saved posts
-- C02 saved score:
+- Leaderboard rank
+- C02 saved score
 - Hero points (equivalent of like)
+<br>
 
-Connecting backend to front (2nd day vic)
-- render the splash forms
-- posts on feed
-- carbon calculator
-- start working on profile styling if you have time
+Feed filtering and search
+- Zero Heroes can filter and search via location, material, category or title
+<br>
 
-Feed filtering/search (3rd day)
-- ZHs can filter and search via location, material, category, title
-
-Document (5th day)
+Document
 - production README
+<br>
+
+### Bonus
+
+C02 saved calculator feature
+- Users can calculate how much carbon footprint is reduced based on their upcycled project
+
+Comments and Following
+- Zero Heroes can comment on posts and follow other Zero Heroes
