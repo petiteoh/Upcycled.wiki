@@ -32,8 +32,7 @@
     }
   },
   errors: {
-    login: ["Incorrect username or password."],
-    reviewForm: ["Your review is too short and leaves us hungry for more. We require at least 20 characters."]
+    login: ["Incorrect username or password."]
   },
   session: { currentUserId: 2 }
 }</code></pre>
