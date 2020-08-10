@@ -1,0 +1,3 @@
+- users/login
+- users/register
+- users/current(JUST FOR TESTING)
