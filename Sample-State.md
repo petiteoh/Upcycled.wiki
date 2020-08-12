@@ -8,7 +8,8 @@
         totalHeroPoints: 178,
         postIds: [1, 2, 3],
         badgeIds: [1, 5], 
-        commentIds: [5, 8]
+        commentIds: [5, 8],
+        upcycledPost: [1, 3, 5, 7]
       },
       2: {
         id: 2,
@@ -17,7 +18,8 @@
         totalHeroPoints: 348,
         postIds: [3, 5, 6],
         badgeIds: [1, 5],
-        commentIds: [5, 8]
+        commentIds: [5, 8],
+        upcycledPost: [1, 3, 5, 7]
       },
     },
     posts: {
