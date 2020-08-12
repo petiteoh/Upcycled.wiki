@@ -7,7 +7,8 @@
         handle: "chocolatecroissant",
         totalHeroPoints: 178,
         postIds: [1, 2, 3],
-        badgeId: [1, 5]
+        badgeIds: [1, 5], 
+        commentIds: [5, 8]
       },
       2: {
         id: 2,
@@ -15,7 +16,8 @@
         handle: "watermelonjuice",
         totalHeroPoints: 348,
         postIds: [3, 5, 6],
-        badgeId: [1, 5]
+        badgeIds: [1, 5],
+        commentIds: [5, 8]
       },
     },
     posts: {
