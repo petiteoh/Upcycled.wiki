@@ -9,7 +9,7 @@ Component layout:
 Routes defined in `App`:
 ### `posts`
 * `/`
-  * `Splash*
+  * `Splash`
 * `/login`
   * `SignUpForm`
 
